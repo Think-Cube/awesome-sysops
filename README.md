@@ -497,6 +497,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 * [autossh](https://www.harding.motd.ca/autossh/) – automatically respawn ssh session after network interruption.
 * [Cluster SSH](https://github.com/duncs/clusterssh) – controls multiple xterm windows via a single graphical console.
 * [Mosh](https://mosh.org/) – the mobile shell.
+* [ShellLeap](https://shellleap.com) – desktop SSH and SFTP client for Windows, Linux and macOS with a built-in MCP server for coding agents.
 * [sshrc](https://github.com/Russell91/sshrc) – sources `~/.sshrc` on your local computer after logging in remotely.
 * [stormssh](https://stormssh.readthedocs.org) – command line tool to manage SSH connections.
 * [Teleport](https://goteleport.com/) – certificate-based access for SSH, Kubernetes, databases, and web apps.
