@@ -341,6 +341,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 * [Uptime Kuma](https://github.com/louislam/uptime-kuma) – easy to use self-hosted monitoring tool.
 * [Zabbix](https://www.zabbix.com/) – enterprise-class software for monitoring networks and applications.
 * [Zenoss](https://www.zenoss.com) – application, server, and network management platform.
+* [ZeroLog Monitoring Converter](https://monitoring-converter.zerolog.ch/) – offline CLI and browser converter translating monitoring checks and alert rules across 11 platforms.
 
 ### Monitoring Dashboards
 
