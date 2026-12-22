@@ -18,6 +18,6 @@ jobs:
       pages: write
       id-token: write
       issues: write
-    uses: Think-Cube/workflows/.github/workflows/awesome-site.yml@v1.7.2
+    uses: Think-Cube/workflows/.github/workflows/awesome-site.yml@v1.7.3
     with:
       site-url: https://sysops.thinkcube.dev/
