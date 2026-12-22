@@ -1,0 +1,23 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "17 7 * * 3"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  site:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      issues: write
+    uses: Think-Cube/workflows/.github/workflows/awesome-site.yml@v1.7.2
+    with:
+      site-url: https://sysops.thinkcube.dev/
