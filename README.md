@@ -179,7 +179,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 ## 📐 Diagramming
 
-* [drawthe.net](http://go.drawthe.net/) – draws network diagrams dynamically from a text file describing placement and layout.
+* [drawthe.net](https://github.com/cidrblock/drawthe.net) – draws network diagrams dynamically from a text file describing placement and layout.
 * [draw.io](https://app.diagrams.net/) – free online diagram software for network and infrastructure diagrams.
 
 ---
