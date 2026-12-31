@@ -84,7 +84,6 @@ A curated list of open source sysadmin resources. From backups and build automat
 * [Consul](https://www.consul.io/) – tool for discovering and configuring services in your infrastructure.
 * [etcd](https://etcd.io/) – highly-available key value store for shared configuration and service discovery.
 * [Juju](https://juju.is/) – cloud orchestration tool managing services as charms with YAML configuration.
-* [MCollective](https://puppet.com/docs/mcollective/current/index.html) – Ruby framework to manage server orchestration, developed by Puppet.
 * [Rundeck](https://www.rundeck.com/) – simple orchestration tool.
 * [Salt](https://saltproject.io/) – fast, scalable and flexible systems management software written in Python/ZeroMQ.
 * [StackStorm](https://stackstorm.com/) – event driven operations and ChatOps platform for infrastructure management.
@@ -192,8 +191,8 @@ A curated list of open source sysadmin resources. From backups and build automat
 * [HDFS](https://hadoop.apache.org/) – distributed, scalable, and portable file-system for the Hadoop framework.
 * [Lustre](https://www.lustre.org/) – parallel distributed file system for large-scale cluster computing.
 * [MooseFS](https://moosefs.com/) – fault tolerant, network distributed file system.
-* [OpenAFS](https://www.openafs.org/) – distributed network file system with read-only replicas and multi-OS support.
-* [TahoeLAFS](https://tahoe-lafs.org/trac/tahoe-lafs) – secure, decentralized, fault-tolerant peer-to-peer distributed data store.
+* [OpenAFS](https://github.com/openafs/openafs) – distributed network file system with read-only replicas and multi-OS support.
+* [TahoeLAFS](https://github.com/tahoe-lafs/tahoe-lafs) – secure, decentralized, fault-tolerant peer-to-peer distributed data store.
 * [XtreemFS](http://www.xtreemfs.org/) – fault-tolerant distributed file system for all storage needs.
 
 ---
@@ -202,7 +201,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 * [Bind](https://www.isc.org/bind/) – the most widely used name server software.
 * [CoreDNS](https://coredns.io/) – fast and flexible DNS server used in Kubernetes.
-* [Designate](https://wiki.openstack.org/wiki/Designate) – DNS REST API supporting several DNS servers as backend.
+* [Designate](https://docs.openstack.org/designate/latest/) – DNS REST API supporting several DNS servers as backend.
 * [djbdns](https://cr.yp.to/djbdns.html) – collection of DNS applications, including tinydns.
 * [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html) – lightweight service providing DNS, DHCP and TFTP for small-scale networks.
 * [Knot](https://www.knot-dns.cz/) – high performance authoritative-only DNS server.
@@ -378,7 +377,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 * [GestióIP](https://www.gestioip.net/) – automated web based IPv4/IPv6 IP Address Management tool.
 * [Netbox](https://netbox.dev/) – IP address management (IPAM) and data center infrastructure management (DCIM) tool.
-* [NOC Project](https://nocproject.org/) – scalable, high-performance OSS system for ISP, service and content providers.
+* [NOC Project](https://getnoc.com/) – scalable, high-performance OSS system for ISP, service and content providers.
 * [Oxidized](https://github.com/ytti/oxidized) – modern network device configuration monitoring with web interface and Git storage.
 * [phpIPAM](https://phpipam.net/) – open source IP address management with PowerDNS integration.
 * [RANCID](http://www.shrubbery.net/rancid/) – monitors network device configuration and maintains history of changes.
@@ -497,8 +496,6 @@ A curated list of open source sysadmin resources. From backups and build automat
 * [autossh](https://www.harding.motd.ca/autossh/) – automatically respawn ssh session after network interruption.
 * [Cluster SSH](https://github.com/duncs/clusterssh) – controls multiple xterm windows via a single graphical console.
 * [Mosh](https://mosh.org/) – the mobile shell.
-* [sshrc](https://github.com/Russell91/sshrc) – sources `~/.sshrc` on your local computer after logging in remotely.
-* [stormssh](https://stormssh.readthedocs.org) – command line tool to manage SSH connections.
 * [Teleport](https://goteleport.com/) – certificate-based access for SSH, Kubernetes, databases, and web apps.
 
 ---
@@ -555,9 +552,9 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 ## 🔀 Version Control
 
+* [Breezy](https://www.breezy-vcs.org/) – friendly distributed version control system, the continuation of GNU Bazaar.
 * [Fossil](https://www.fossil-scm.org/) – distributed version control with built-in wiki and bug tracking.
 * [Git](https://git-scm.com/) – distributed revision control and source code management with an emphasis on speed.
-* [GNU Bazaar](https://bazaar.canonical.com/) – distributed revision control system sponsored by Canonical.
 * [Mercurial](https://www.mercurial-scm.org/) – another distributed revision control.
 * [Subversion](https://subversion.apache.org/) – client-server revision control system.
 
@@ -619,7 +616,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 ## 📚 Wikis
 
 * [BookStack](https://www.bookstackapp.com/) – simple, user-friendly wiki built with PHP using MySQL for storage.
-* [DokuWiki](https://www.dokuwiki.org/dokuwiki) – simple to use and highly versatile wiki that doesn't require a database.
+* [DokuWiki](https://github.com/dokuwiki/dokuwiki) – simple to use and highly versatile wiki that doesn't require a database.
 * [Gitea Wiki](https://gitea.io/) – built-in wiki feature in Gitea repositories.
 * [Gollum](https://github.com/gollum/gollum) – simple, Git-powered wiki with a sweet API and local frontend.
 * [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) – used to power Wikipedia.
@@ -648,7 +645,6 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 ## Newsletters
 
-* [DevOpsLinks](https://devopslinks.com) – community of DevOps, SysAdmin and Developers with a weekly newsletter.
 * [Servers for Hackers](https://serversforhackers.com/) – newsletter for programmers who need to know their way around a server.
 
 ## Repositories
