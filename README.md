@@ -185,7 +185,7 @@ A curated list of open source sysadmin resources. From backups and build automat
 
 ## 📁 Distributed Filesystems
 
-* [Ceph](https://ceph.io/) – distributed object store and file system.
+* [Ceph](https://ceph.io/en/) – distributed object store and file system.
 * [DRBD](https://linbit.com/drbd/) – distributed replicated block device.
 * [GlusterFS](https://www.gluster.org/) – scale-out network-attached storage file system.
 * [HDFS](https://hadoop.apache.org/) – distributed, scalable, and portable file-system for the Hadoop framework.
